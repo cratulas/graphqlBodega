@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "java",
+    "DB_URL": "jdbc:oracle:thin:@your_database_high",
+    "DB_USER": "your_db_user",
+    "DB_PASS": "your_db_password",
+    "TNS_ADMIN": "C:\\path\\to\\your\\Wallet_Database",
+    "EVENT_GRID_TOPIC_ENDPOINT": "https://your-eventgrid-topic.region-1.eventgrid.azure.net/api/events",
+    "EVENT_GRID_ACCESS_KEY": "<YOUR_EVENT_GRID_ACCESS_KEY>"
+  }
+}

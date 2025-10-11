@@ -1,0 +1,16 @@
+schema { query: Query, mutation: Mutation }
+
+type Query {
+  bodegas(page: Int = 0, size: Int = 50): [Bodega!]!
+  bodega(id: ID!): Bodega
+}
+
+type Mutation {
+  createBodega(input: BodegaInput!): Bodega!
+  updateBodega(id: ID!, input: BodegaUpdateInput!): Bodega!
+  softDeleteBodega(id: ID!): Boolean!
+}
+
+type Bodega { id: ID!, nombre: String!, direccion: String, activo: String! }
+input BodegaInput { nombre: String!, direccion: String, activo: String = "S" }
+input BodegaUpdateInput { nombre: String, direccion: String, activo: String }
